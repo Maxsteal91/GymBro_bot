@@ -2,13 +2,13 @@ import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes, ConversationHandler, MessageHandler, filters
 import asyncio
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 import os
 import json
 from datetime import datetime
 import random
 
-load_dotenv()
+# load_dotenv()
 TOKEN = os.getenv("TELEGRAM_TOKEN")
 WORKOUTS_FILE = "workouts.json"
 WEIGHTS_FILE = "weights_data.json"
