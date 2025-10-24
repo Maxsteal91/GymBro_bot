@@ -1,0 +1,22 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# System and config files
+.DS_Store
+.env
+
+# Project-specific exclusions
+.idea/
+exercises/
+
+# Saving Files
+workouts.json
+weights_data.json
+workouts_history.json
+
+
